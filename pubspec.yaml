@@ -1,0 +1,42 @@
+name: fox_hound
+description: "Fox-Hound: a stealth, sensor-driven personal safety app that detects distress and alerts trusted contacts automatically."
+publish_to: 'none'
+
+version: 1.4.1+6
+
+environment:
+  sdk: ^3.11.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Sensors & detection
+  sensors_plus: ^4.0.2
+
+  # Persistence (settings, contacts, incident history)
+  shared_preferences: ^2.2.2
+
+  # Location for SOS messages and live tracking
+  geolocator: ^14.0.0
+
+  # Evidence audio recording (kept below v7, which needs Dart 3.12 + AGP 9)
+  record: ">=6.1.1 <7.0.0"
+  path_provider: ^2.1.4
+
+  # Alerts
+  url_launcher: ^6.3.0
+  http: ^1.2.0
+
+  # Runtime permissions (Android)
+  permission_handler: ^12.0.1
+
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
