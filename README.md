@@ -92,7 +92,7 @@ flutter run --dart-define=EMAILJS_SERVICE_ID=xxx --dart-define=EMAILJS_TEMPLATE_
 In the EmailJS dashboard enable **Account → Security → Allow EmailJS API for non-browser applications**. Template variables available: `to_email`, `user_name`, `location_url`, `message`, `time`.
 
 ### iOS notes
-iOS works in the foreground: motion detection, GPS, SMS composer, call, evidence recording, stealth screen, fake call, PIN/duress. Apple doesn't allow silent SMS, always-on speech recognition or volume-button capture, so those are Android-only.
+iOS works in the foreground: motion detection, GPS, SMS composer, call, evidence recording, stealth screen, fake call, PIN. The duress PIN only closes the SOS screen on iOS: it sends no alert. Apple doesn't allow silent SMS, always-on speech recognition or volume-button capture, so those are Android-only.
 
 ## Known limitations (honest list)
 * **The incident log opens without a PIN and shows that a duress code was used.** Anyone who holds the unlocked phone can open it from the home screen and read "Duress code used".
