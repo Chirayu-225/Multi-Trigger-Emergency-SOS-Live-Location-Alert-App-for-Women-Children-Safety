@@ -95,6 +95,8 @@ In the EmailJS dashboard enable **Account → Security → Allow EmailJS API for
 iOS works in the foreground: motion detection, GPS, SMS composer, call, evidence recording, stealth screen, fake call, PIN/duress. Apple doesn't allow silent SMS, always-on speech recognition or volume-button capture, so those are Android-only.
 
 ## Known limitations (honest list)
+* **The incident log opens without a PIN and shows that a duress code was used.** Anyone who holds the unlocked phone can open it from the home screen and read "Duress code used".
+* **On iOS, the duress PIN sends no alert message and starts no new tracking.** It only closes the SOS screen. The silent "NOT safe" message and the live tracking work on Android only.
 * Background detection stops if the user swipes the app away from Recents (Android ties the Dart engine to the activity).
 * Some phones (Xiaomi, Oppo, Vivo, Samsung) aggressively kill background apps — users should set Fox-Hound's battery mode to *Unrestricted*.
 * Google's speech recognizer may stop serving a background app on some devices; the voice codeword is most reliable with the app open.
